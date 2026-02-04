@@ -1,0 +1,161 @@
+/* 🌈 Animated Background */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(270deg, #ff6ec4, #7873f5, #4facfe, #43e97b);
+    background-size: 800% 800%;
+    animation: gradientBG 12s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 🧊 Glassmorphism Calculator */
+.container {
+    width: 360px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* 🔝 Top Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar h2 {
+    margin: 0;
+}
+
+.top-bar button {
+    background: rgba(255,255,255,0.3);
+    border: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* 📺 Display Glow */
+#display {
+    width: 100%;
+    height: 60px;
+    margin: 12px 0;
+    font-size: 26px;
+    text-align: right;
+    padding-right: 10px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(0,0,0,0.3);
+    color: #00ffea;
+    box-shadow: inset 0 0 10px rgba(0,255,234,0.8);
+}
+
+/* 🔢 Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* 🧮 Buttons Style */
+button {
+    height: 48px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.25);
+    color: white;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ✨ Hover Glow */
+button:hover {
+    background: rgba(255,255,255,0.45);
+    box-shadow: 0 0 12px rgba(255,255,255,0.8);
+}
+
+/* 💥 Click Effect */
+button:active {
+    transform: scale(0.92);
+}
+
+/* 🟠 Equal Button */
+.equal {
+    background: linear-gradient(135deg, #ff9500, #ff5e00);
+    color: white;
+    font-weight: bold;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+/* 🧠 Scientific Buttons */
+.sci button {
+    background: rgba(0,0,0,0.3);
+}
+
+/* 📜 History */
+.history {
+    margin-top: 15px;
+    max-height: 120px;
+    overflow-y: auto;
+    background: rgba(0,0,0,0.25);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.history h3 {
+    margin-top: 0;
+}
+
+.history li {
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding: 4px 0;
+}
+
+/* ☀️ Light Mode */
+body.light {
+    background: linear-gradient(270deg, #fdfbfb, #ebedee);
+}
+
+body.light .container {
+    color: black;
+}
+
+body.light button {
+    color: black;
+}
+
+@keyframes ripple {
+    from {
+        transform: scale(0);
+        opacity: 1;
+    }
+    to {
+        transform: scale(2.5);
+        opacity: 0;
+    }
+}
